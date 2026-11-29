@@ -112,3 +112,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rv{opacity:1;transform:none}
 }
+
+/* tall mobile page layout (Sort My Scene) */
+.mobile{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:clamp(32px,6vw,96px);align-items:start;padding-bottom:40px}
+.mobile .phone img{width:100%;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(0,0,0,.2)}
+.mobile .side{position:sticky;top:100px;display:flex;flex-direction:column;gap:clamp(28px,4vw,48px)}
+.mobile figcaption{margin-top:12px;font-size:13px;color:var(--mute);display:flex;justify-content:space-between}
+@media (max-width:760px){.mobile{grid-template-columns:1fr}.mobile .side{position:static}}
